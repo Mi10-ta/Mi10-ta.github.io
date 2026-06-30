@@ -1,5 +1,3 @@
-# Mi10-ta.github.io
-<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
