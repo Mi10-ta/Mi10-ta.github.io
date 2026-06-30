@@ -337,7 +337,7 @@
       ]
     },
     {
-      text:"Was macht dir am meisten Spaß?",
+      text:"Was macht dir am meisten Spass?",
       options:[
         ["Programmieren","fuchs"],
         ["Designen","panda"],
@@ -376,7 +376,7 @@
         ["Das könnte schöner sein.","panda"],
         ["Was wäre wenn...?","affe"],
         ["Lasst uns reden.","delfin"],
-        ["Denkt größer!","adler"],
+        ["Denkt grösser!","adler"],
         ["Wer macht was?","biber"]
       ]
     }
@@ -387,7 +387,7 @@
     panda:  {emoji:"🐼", title:"Design-Panda",             color:"#0D9488", desc:"Du erkennst sofort, wenn etwas schöner sein könnte. Ästhetik ist deine Superkraft."},
     affe:   {emoji:"🐒", title:"Ideen-Affe",               color:"#D97706", desc:"Dein Kopf produziert Ideen schneller, als du sie aufschreiben kannst."},
     delfin: {emoji:"🐬", title:"Kommunikations-Delfin",    color:"#2563EB", desc:"Du bringst Menschen und Ideen zusammen und machst selbst trockene Themen spannend."},
-    adler:  {emoji:"🦅", title:"Visionär-Adler",           color:"#7C3AED", desc:"Du denkst groß und weit voraus und erkennst Chancen früh."},
+    adler:  {emoji:"🦅", title:"Visionär-Adler",           color:"#7C3AED", desc:"Du denkst gross und weit voraus und erkennst Chancen früh."},
     biber:  {emoji:"🦫", title:"Projekt-Biber",            color:"#B45309", desc:"Während andere brainstormen, setzt du die Ideen bereits um."}
   };
 
